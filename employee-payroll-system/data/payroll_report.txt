@@ -1,0 +1,25 @@
+=========================================================================
+                    MONTHLY PAYROLL SUMMARY REPORT
+Generated: 2026-12-15 13:58:12
+=========================================================================
+
+Total Employees : 5
+Total Gross Pay : $34952.50
+Total Net Pay   : $29871.75
+
+--- Department Breakdown ---
+Engineering    | Headcount:  2 | Total Net: $ 13404.50 | Avg Net: $ 6702.25 | Max: $ 7387.00
+QA             | Headcount:  2 | Total Net: $ 11072.25 | Avg Net: $ 5536.13 | Max: $ 6048.00
+CloudOps       | Headcount:  1 | Total Net: $  5395.00 | Avg Net: $ 5395.00 | Max: $ 5395.00
+
+--- Employee Payout Details (Sorted by Net Pay Desc) ---
+[EMP102] Priya Nair         | FULL_TIME  | Dept: Engineering  | Net Pay: $7387.00
+   Base: $7800.00 + Bonus: $1100.00 = Gross: $8900.00 | Deductions (17%): -$1513.00 | Net: $7387.00
+[EMP103] Rohan Verma        | CONTRACT   | Dept: QA           | Net Pay: $6048.00
+   160 hrs x $42.00/hr = Gross: $6720.00 | TDS (10%): -$672.00 | Net: $6048.00
+[EMP101] Aarav Sharma       | FULL_TIME  | Dept: Engineering  | Net Pay: $6017.50
+   Base: $6500.00 + Bonus: $750.00 = Gross: $7250.00 | Deductions (17%): -$1232.50 | Net: $6017.50
+[EMP104] Sneha Iyer         | FULL_TIME  | Dept: CloudOps     | Net Pay: $5395.00
+   Base: $6000.00 + Bonus: $500.00 = Gross: $6500.00 | Deductions (17%): -$1105.00 | Net: $5395.00
+[EMP105] Vikram Patel       | CONTRACT   | Dept: QA           | Net Pay: $5024.25
+   145 hrs x $38.50/hr = Gross: $5582.50 | TDS (10%): -$558.25 | Net: $5024.25

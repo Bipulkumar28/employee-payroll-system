@@ -1,0 +1,6 @@
+id,type,name,email,department,joinDate,primaryAmount,secondaryAmount
+EMP101,FULL_TIME,Aarav Sharma,aarav.sharma@cognizant.com,Engineering,2022-06-15,6500.00,750.00
+EMP102,FULL_TIME,Priya Nair,priya.nair@cognizant.com,Engineering,2021-03-10,7800.00,1100.00
+EMP103,CONTRACT,Rohan Verma,rohan.verma@cognizant.com,QA,2024-01-08,42.00,160
+EMP104,FULL_TIME,Sneha Iyer,sneha.iyer@cognizant.com,CloudOps,2023-09-01,6000.00,500.00
+EMP105,CONTRACT,Vikram Patel,vikram.patel@cognizant.com,QA,2024-05-20,38.50,145
